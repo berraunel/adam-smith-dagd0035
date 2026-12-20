@@ -1,0 +1,6 @@
+{
+  "name": "Adam Smith (1723–1790)",
+  "description": "Yapay Zeka Araçları Kullanımı dersi final ödevi için hazırlanan, Adam Smith'in hayatını, eserlerini, zaman çizelgesini ve akademik kaynakçasını sunan tek sayfalık bilgilendirici web sitesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
